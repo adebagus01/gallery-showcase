@@ -41,7 +41,7 @@ export default function Footer() {
           <h2 className="max-w-[11em] font-display text-display">
             Have a wall that needs&nbsp;work?
           </h2>
-          <MagneticButton href="mailto:studio@atelier.works">
+          <MagneticButton href="mailto:hello@zerolab.studio">
             Start a<br />
             project ↗
           </MagneticButton>
@@ -107,13 +107,13 @@ export default function Footer() {
       {/* Oversized wordmark, cropped at the floor line */}
       <div aria-hidden="true" className="overflow-hidden px-gutter">
         <p className="translate-y-[13%] select-none font-display text-[clamp(4.5rem,19.5vw,24rem)] leading-[0.8] tracking-[-0.03em]">
-          Atelier
+          Zerolab
           <span className="align-top text-[0.4em] leading-none text-oxide">®</span>
         </p>
       </div>
 
       <div className="flex flex-wrap justify-between gap-2 border-t border-bone/10 px-gutter py-5 text-meta uppercase tracking-[0.14em] text-bone/60">
-        <span>© 2026 Atelier — a fictional studio</span>
+        <span>© 2026 Zerolab — a fictional studio</span>
         <span>Jakarta & remote</span>
       </div>
     </footer>

@@ -50,7 +50,7 @@ export default function Manifesto() {
         </span>
       </p>
       <p className="mt-12 text-meta uppercase tracking-[0.14em] text-umber">
-        — Atelier, wall text · set in Fraunces & Archivo
+        — Zerolab, wall text · set in Fraunces & Archivo
       </p>
     </section>
   );

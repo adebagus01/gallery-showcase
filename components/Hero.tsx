@@ -44,7 +44,7 @@ export default function Hero() {
           animate={state}
           className="mb-10 text-meta uppercase tracking-[0.14em] text-umber sm:mb-14"
         >
-          Atelier — a digital design studio
+          Zerolab — a digital design studio
           <span className="hidden sm:inline"> · est. 2019, Jakarta & remote</span>
         </motion.p>
 

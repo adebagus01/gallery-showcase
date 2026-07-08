@@ -18,11 +18,11 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  title: "Atelier® — Software, hung like paintings",
+  title: "Zerolab® — Software, hung like paintings",
   description:
     "A digital design studio in the shape of a gallery. Ten selected works in branding, web, motion and spatial design — hung in one long room.",
   openGraph: {
-    title: "Atelier® — Software, hung like paintings",
+    title: "Zerolab® — Software, hung like paintings",
     description:
       "Ten selected works in branding, web, motion and spatial design — hung in one long room.",
     type: "website",

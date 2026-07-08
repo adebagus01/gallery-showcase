@@ -6,7 +6,7 @@ import { EASE } from "@/lib/motion";
 import { useStage } from "@/lib/Stage";
 import { useSmoothScroll } from "@/lib/SmoothScroll";
 
-const SEEN_KEY = "atelier:intro-seen";
+const SEEN_KEY = "zerolab:intro-seen";
 const COUNT_MS = 700;
 
 type Phase = "counting" | "exiting" | "done";
@@ -96,7 +96,7 @@ export default function Preloader() {
     <motion.div
       id="preloader"
       role="status"
-      aria-label="Atelier is opening"
+      aria-label="Zerolab is opening"
       onClick={finish}
       initial={false}
       animate={
@@ -110,7 +110,7 @@ export default function Preloader() {
         A gallery of digital work
       </p>
       <p className="font-display text-[clamp(2.75rem,8vw,6.5rem)] leading-none tracking-[-0.02em]">
-        Atelier
+        Zerolab
         <span className="align-top text-[0.45em] leading-none text-oxide">®</span>
       </p>
       <div className="flex items-end justify-between">

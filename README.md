@@ -1,4 +1,4 @@
-# Atelier® — Software, hung like paintings
+# Zerolab® — Software, hung like paintings
 
 A portfolio-style gallery in the visual language of a modern digital design
 studio. The site is built as a single continuous exhibition: a typographic

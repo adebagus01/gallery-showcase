@@ -51,7 +51,7 @@ export default function Nav() {
           }}
           className="font-display text-lg tracking-tight"
         >
-          Atelier<span className="text-oxide">®</span>
+          Zerolab<span className="text-oxide">®</span>
         </a>
         <ul className="flex items-center gap-5 sm:gap-8">
           {LINKS.map((l) => (
