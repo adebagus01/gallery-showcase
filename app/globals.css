@@ -13,7 +13,7 @@
   --color-umber: #635c4f;
   --color-oxide: #9a4426;
 
-  --font-display: var(--font-fraunces), "Georgia", serif;
+  --font-display: var(--font-bricolage), "Arial Black", sans-serif;
   --font-sans: var(--font-archivo), system-ui, sans-serif;
 
   /* One easing curve for the whole exhibition */
@@ -42,8 +42,8 @@
   --text-display--letter-spacing: -0.015em;
 
   --text-hero: clamp(3.1rem, 0.9rem + 10vw, 11rem);
-  --text-hero--line-height: 0.96;
-  --text-hero--letter-spacing: -0.02em;
+  --text-hero--line-height: 0.94;
+  --text-hero--letter-spacing: -0.03em;
 
   /* Rhythm */
   --spacing-gutter: clamp(1.25rem, 4vw, 3.5rem);
@@ -73,12 +73,11 @@ body {
   outline-offset: 3px;
 }
 
-/* Fraunces voice: calm by default, wonky on demand */
-.font-display {
-  font-variation-settings: "SOFT" 0, "WONK" 0;
-}
-.wonk {
-  font-variation-settings: "SOFT" 60, "WONK" 1;
+/* Display voice: Bricolage carries weight; utilities may override per use */
+@layer base {
+  .font-display {
+    font-weight: 600;
+  }
 }
 
 /* ---------------------------------------------------------------------------

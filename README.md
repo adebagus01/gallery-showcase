@@ -9,7 +9,7 @@ footer with a live studio clock.
 ## Stack
 
 - **Next.js** (App Router) · **Tailwind CSS v4** · **Framer Motion** · **Lenis**
-- Type: **Fraunces** (display serif, SOFT/WONK/opsz axes) + **Archivo** (UI sans), via `next/font`
+- Type: **Bricolage Grotesque** (display grotesque, opsz/wdth axes) + **Archivo** (UI sans), via `next/font`
 - Tokens: palette, fluid type scale, spacing and the shared easing curve live in
   `app/globals.css` under `@theme`
 

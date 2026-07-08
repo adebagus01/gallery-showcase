@@ -27,7 +27,7 @@ export default function ArtCover({
         <div className="h-px w-full bg-current opacity-30" />
         <p
           aria-hidden="true"
-          className="wonk -mb-[0.26em] mt-[0.05em] font-display text-[26cqw] italic leading-none tracking-[-0.02em]"
+          className="-mb-[0.24em] mt-[0.05em] font-display text-[26cqw] font-bold leading-none tracking-[-0.02em]"
         >
           {art.glyph}
         </p>

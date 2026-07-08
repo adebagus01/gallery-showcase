@@ -1,14 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, Fraunces } from "next/font/google";
+import { Archivo, Bricolage_Grotesque } from "next/font/google";
 import { SmoothScroll } from "@/lib/SmoothScroll";
 import "./globals.css";
 
-const fraunces = Fraunces({
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
-  style: ["normal", "italic"],
-  axes: ["SOFT", "WONK", "opsz"],
+  axes: ["opsz", "wdth"],
   display: "swap",
-  variable: "--font-fraunces",
+  variable: "--font-bricolage",
 });
 
 const archivo = Archivo({
@@ -37,7 +36,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${archivo.variable}`}>
+    <html lang="en" className={`${bricolage.variable} ${archivo.variable}`}>
       <body>
         {/* Without JS the preloader must never trap the page */}
         <noscript>

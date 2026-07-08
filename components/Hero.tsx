@@ -64,7 +64,7 @@ export default function Hero() {
               <motion.span
                 variants={line}
                 className={`block will-change-transform ${l.indent} ${
-                  l.italic ? "wonk italic pr-[0.06em] text-umber" : ""
+                  l.italic ? "text-umber" : ""
                 }`}
               >
                 {l.text}

@@ -164,7 +164,7 @@ function EndPlaque() {
     <div className="flex w-[30vw] shrink-0 flex-col justify-center pr-[4vw]">
       <p className="font-display text-display text-ink">
         End of<br />
-        <em className="wonk italic text-umber">the room.</em>
+        <em className="not-italic text-umber">the room.</em>
       </p>
       <p className="mt-6 text-meta uppercase tracking-[0.14em] text-umber">
         The full catalogue continues below ↓

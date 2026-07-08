@@ -10,7 +10,7 @@ import {
 } from "framer-motion";
 import SectionHead from "@/components/SectionHead";
 
-/* Words wrapped in *asterisks* render italic. */
+/* Words wrapped in *asterisks* render as oxide emphasis. */
 const TEXT =
   "Most software is made to be used and forgotten. We make *the* *other* *kind* — interfaces with a point of view, motion with manners, typography that can hold a wall. If a screen cannot be *hung,* it is not finished.";
 
@@ -33,7 +33,7 @@ export default function Manifesto() {
       <SectionHead index="03" name="Wall Text" />
       <p
         ref={ref}
-        className="mt-12 max-w-[26ch] font-display text-wall sm:mt-16"
+        className="mt-12 max-w-[26ch] font-display font-medium text-wall sm:mt-16"
       >
         <span className="sr-only">{TEXT.replaceAll("*", "")}</span>
         <span aria-hidden="true">
@@ -50,7 +50,7 @@ export default function Manifesto() {
         </span>
       </p>
       <p className="mt-12 text-meta uppercase tracking-[0.14em] text-umber">
-        — Zerolab, wall text · set in Fraunces & Archivo
+        — Zerolab, wall text · set in Bricolage Grotesque & Archivo
       </p>
     </section>
   );
@@ -78,7 +78,7 @@ function Word({
   return (
     <motion.span
       style={{ opacity: reduced ? 1 : opacity }}
-      className={italic ? "wonk italic" : undefined}
+      className={italic ? "text-oxide" : undefined}
     >
       {word}{" "}
     </motion.span>
