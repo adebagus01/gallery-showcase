@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Atelier design tokens
+   Palette: Bone (plaster base) · Linen (room walls) · Ink (text/dark fields)
+            Umber (secondary) · Oxide (burnt-sienna accent, used sparingly)
+--------------------------------------------------------------------------- */
+
+@theme {
+  --color-bone: #ede9e0;
+  --color-linen: #e3ddd0;
+  --color-ink: #17140f;
+  --color-umber: #635c4f;
+  --color-oxide: #9a4426;
+
+  --font-display: var(--font-fraunces), "Georgia", serif;
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+
+  /* One easing curve for the whole exhibition */
+  --ease-gallery: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Fluid type scale */
+  --text-meta: 0.6875rem;
+  --text-meta--line-height: 1.5;
+  --text-meta--letter-spacing: 0.14em;
+
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.65;
+
+  --text-plaque: clamp(1.25rem, 0.9rem + 1.4vw, 2rem);
+  --text-plaque--line-height: 1.05;
+
+  --text-index: clamp(1.5rem, 0.95rem + 2.4vw, 2.75rem);
+  --text-index--line-height: 1.05;
+  --text-index--letter-spacing: -0.01em;
+
+  --text-wall: clamp(1.65rem, 0.9rem + 3.1vw, 3.8rem);
+  --text-wall--line-height: 1.22;
+
+  --text-display: clamp(2.25rem, 1.3rem + 4.2vw, 5.25rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.015em;
+
+  --text-hero: clamp(3.1rem, 0.9rem + 10vw, 11rem);
+  --text-hero--line-height: 0.96;
+  --text-hero--letter-spacing: -0.02em;
+
+  /* Rhythm */
+  --spacing-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --spacing-section: clamp(7rem, 18vh, 12rem);
+}
+
+/* ---------------------------------------------------------------------------
+   Base
+--------------------------------------------------------------------------- */
+
+html {
+  scroll-behavior: auto; /* Lenis (or instant jumps under reduced motion) */
+}
+
+body {
+  @apply bg-bone font-sans text-body text-ink antialiased;
+  font-optical-sizing: auto;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-bone);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-oxide);
+  outline-offset: 3px;
+}
+
+/* Fraunces voice: calm by default, wonky on demand */
+.font-display {
+  font-variation-settings: "SOFT" 0, "WONK" 0;
+}
+.wonk {
+  font-variation-settings: "SOFT" 60, "WONK" 1;
+}
+
+/* ---------------------------------------------------------------------------
+   Lenis smooth scroll
+--------------------------------------------------------------------------- */
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------------------
+   Ambient motion
+--------------------------------------------------------------------------- */
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 36s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Accessible skip link */
+.skip-link {
+  @apply fixed left-gutter top-4 z-[120] -translate-y-24 bg-ink px-4 py-2 text-meta uppercase tracking-[0.14em] text-bone transition-transform duration-300;
+}
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
